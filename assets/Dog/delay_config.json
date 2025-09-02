@@ -1,0 +1,7 @@
+{
+    "Delay": {
+        "idle": 1000,
+        "walking_right": 100,
+        "walking_left": 100
+    }
+}
